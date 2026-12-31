@@ -5,11 +5,5 @@ __pycache__/
 instance/
 frontend/node_modules/
 frontend/dist/
-lebrief_local.sqlite3
-nrcls.pt
-news_vectors.npy
-bundle.joblib
-Category Images/
-data/
 .env.example
 
